@@ -36,5 +36,19 @@
 
 ---
 
+## 🚀 Proyectos
+
+### 🏍️ KTM Dealership Website (en desarrollo)
+🌐 Web de un concesionario de motos KTM como proyecto personal de frontend
+
+🔧 Tecnologías: HTML · CSS · JavaScript  
+🎯 Objetivo: mejorar diseño web, responsive design y experiencia de usuario  
+
+📦 Estado: en desarrollo / refactorizando diseño
+
+🔗 Repositorio: https://github.com/PabloMarNu/WebKTM
+
+---
+
 ## 📫 Contacto
 📩 Email: pablomarnu11@gmail.com
